@@ -53,3 +53,4 @@ pykeyboard==0.1.5
 
 # ── Heroku Restart Support ────────────────────────────────────────────
 heroku3==5.2.1
+six
